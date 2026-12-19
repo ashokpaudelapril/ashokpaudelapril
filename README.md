@@ -2,8 +2,8 @@
 
 # Hey, I'm Ashok Paudel 👋
 
-**Electrical Engineering @ Texas State University** · Computer Engineering Concentration  
-*Quantum Computing · Semiconductor Fabrication · ML & AI · Astrophysics · Full-Stack Development*
+**Electrical Engineering @ Texas State University** · Computer Engineering Concentration
+*Edge AI · Embedded Systems · Computer Architecture · Hardware–Software Co-Design*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-ashokpaudelapril.com-black?style=flat-square&logo=vercel)](https://ashokpaudelapril.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ashokpaudelapril-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/ashokpaudelapril/)
@@ -18,11 +18,9 @@
 
 > *"We are better together, with ethics and empathy."*
 
-I'm an EE student who can't stop being curious about what's next in computing. My obsession lives at the intersection of **quantum hardware**, **semiconductor fabrication**, and **AI/ML** — the layers where the next generation of computers will actually be built.
+I'm a senior in Electrical Engineering with an applied mathematics minor. I enjoy working close to hardware: writing firmware, reading sensors, and measuring how systems behave.
 
-I love connecting dots across fields. To me, understanding how a qubit behaves and how humans make decisions aren't that far apart — both are about systems, uncertainty, and behavior. So alongside the engineering, I explore behavioral economics, psychology, and leadership, because building better technology means understanding the people it's built for.
-
-Outside of engineering? I write about love, life, philosophy, and the cosmos.
+I'm interested in running machine learning models on small devices, and in deciding what to sense, what to process locally and what to send. I believe building better technology means understanding the people it's built for.
 
 ---
 
@@ -30,65 +28,70 @@ Outside of engineering? I write about love, life, philosophy, and the cosmos.
 
 | Role | Organization | Focus |
 |------|-------------|-------|
-| 🌌 Summer Scholar | University of Maryland, GRAD-MAP | AI/ML for Tidal Disruption Event detection using Rubin Observatory data |
-| 🧬 PREM Quantum Researcher | Texas State University, Physics | DNA nanostructures for qubit formation, 2D quantum dot arrays |
-| 📡 Wi-Fi HaLow Research | Texas State, Ingram School of Engineering | Edge-managed IoT testbed: CAC, DCS, RAW protocols for high-density sensor environments |
-| 🌍 Outreach Director | Trinket For Education (Nonprofit) | Raising Nepal's high school graduation rate to 90% |
-| ➕ Math Tutor | Texas State, SLAC | 100+ hours of individualized tutoring across math, physics, and CS |
+| 📡 Wi-Fi HaLow Research | Texas State, Ingram School of Engineering | Edge-managed IEEE 802.11ah testbed for dense IoT networks |
+| 🧬 PREM Researcher | Texas State, Physics | DNA-mediated assembly of quantum-dot nanoparticles |
+| ⚡ President | IEEE Student Branch, Texas State | Embedded systems projects, workshops and industry engagement |
+| 🎓 Incoming Fellow | NSF CI Compass Fellowship | Spring 2027 cohort |
+| 🌍 Student Development Director | A Trinket for Education | Workshops for students in Nepal |
+| ➕ Math Tutor | Texas State, SLAC | About 500 hours of tutoring for 150+ students |
 
 ---
 
 ## 🛠️ Tech & Tools
 
-**Languages**  
+**Languages**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-1F6FEB?style=flat-square)
+![ARM Assembly](https://img.shields.io/badge/ARM_Assembly-0091BD?style=flat-square&logo=arm&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-E16737?style=flat-square)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
-![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
 
-**Web & Backend**  
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+**Embedded & Hardware**
+![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![ThreadX](https://img.shields.io/badge/ThreadX_RTOS-555555?style=flat-square)
+![Wi-Fi HaLow](https://img.shields.io/badge/Wi--Fi_HaLow-802.11ah-blue?style=flat-square)
 
-**ML / AI**  
+**ML / AI**
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-189AB4?style=flat-square)
-![LSTM](https://img.shields.io/badge/LSTM-blueviolet?style=flat-square)
+![llama.cpp](https://img.shields.io/badge/llama.cpp-333333?style=flat-square)
 
-**Hardware & Research**  
-![Quantum Computing](https://img.shields.io/badge/Quantum_Computing-6A0DAD?style=flat-square)
-![Semiconductor Fab](https://img.shields.io/badge/Semiconductor_Fabrication-silver?style=flat-square)
-![MOCVD](https://img.shields.io/badge/MOCVD-gray?style=flat-square)
-![Gpredict](https://img.shields.io/badge/Orbit_Tracking-gpredict-blue?style=flat-square)
+**Web & Backend**
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ---
 
 ## 🚀 Highlights
 
-- 🌌 **UMD GRAD-MAP Summer Scholar** — Using ML to detect rare Tidal Disruption Events in Rubin Observatory time-domain data
-- 🛰️ **Satellite Ground Station Lead** — Pleiades-Maia Mission: designed and deployed a 4-antenna array with automated orbit tracking
-- 🔬 **UT Austin ECE Next Researcher** — Built predictive models for Metal-Assisted Chemical Etching (MacEtch) in semiconductor patterning
-- 📈 **Civil Engineering ML Research** — LSTM & XGBoost models with 85%+ accuracy forecasting sensor resistance 200+ time steps ahead
-- 📡 **Wi-Fi HaLow Testbed** — 90%+ device association rate and ~50% stability improvement over traditional 2.4/5 GHz Wi-Fi
-- 🏆 Dean's List (×4) · Presidential Merit Scholarship · VP of Events @ IEEE Student Branch
+- ⚡ **GaN-Based Renewable Energy Converter** — Senior design; co-designed the buck stage and its charging control ([code](https://github.com/ashokpaudelapril/Senior_Design_Arduino_Code))
+- 🔧 **IEEE Embedded Systems Series** — A semester of FRDM-KL26Z firmware projects for 24 students ([repos](https://github.com/IEEE-TXST))
+- 📶 **LoRa Packet-Loss Prediction** — Testing whether recent packet history helps predict the next loss ([code](https://github.com/ashokpaudelapril/lora-packet-loss))
+- 🌌 **UMD GRAD-MAP Summer Scholar (2026)** — Identified 17 preliminary tidal disruption event candidates (not confirmed) from Rubin Observatory data
+- 🔬 **UT Austin ECE Next (2025)** — Finite element modeling of Metal-Assisted Chemical Etching
+- 🛰️ **Ground Station Lead** — Pleiades-Maia satellite mission
+- 🏆 Texas State Calculus Bee, 1st Place (2026) · President's Honor Scholarship · President's List / Dean's List
 
 ---
 
 ## 🌱 What I'm Exploring
 
 ```
-Quantum Information  <->  DNA Nanotechnology  <->  Semiconductor Fabrication
-        |                                                  |
-   Machine Learning  <->  Astrophysics (TDEs)  <->  Behavioral Economics & Leadership
+Edge AI  <->  Embedded Systems  <->  Computer Architecture
+   |                                          |
+Trustworthy AI  <->  Hardware–Software Co-Design  <->  Distributed Edge Computing
 ```
 
-I believe the most interesting breakthroughs happen when the **hardware** and **intelligence** layers evolve together — and when the engineers building them understand the humans they're building for.
+Also: computational astrophysics, scientific instrumentation, quantum information science, and semiconductor devices.
 
 ---
 
